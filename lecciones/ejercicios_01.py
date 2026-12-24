@@ -40,4 +40,4 @@ suma_texto = "5" + "5"
 print(f"{suma_texto}")
 ## al sumar dos string realiza la concatenacion
 print(f"{"5" *3}")
-print(f"{"5" +3}")
+print(f"{int("5") +3}")
